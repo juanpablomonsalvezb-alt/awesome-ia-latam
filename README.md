@@ -69,6 +69,7 @@ Mantenido por la comunidad. Contribuciones bienvenidas vía Pull Request.
 ### Productividad
 - **[Notion AI](https://www.notion.so/product/ai)** — Asistente de escritura integrado.
 - **[Granola](https://granola.ai)** — Notas de reuniones con IA.
+- **[Matlack](https://matlack.io/es)** — Aplicación web para preparar propuestas y presupuestos y enviar PDF para firma electrónica. Su conector MCP permite preparar borradores desde aplicaciones de IA compatibles.
 - **[Reflect](https://reflect.app)** — Notas conectadas con IA.
 
 ### Programación
