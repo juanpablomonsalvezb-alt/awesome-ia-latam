@@ -63,6 +63,7 @@ Mantenido por la comunidad. Contribuciones bienvenidas vía Pull Request.
 ### Transcripción y audio
 - **[Otter.ai](https://otter.ai)** — Transcripción de reuniones con resumen automático.
 - **[Fireflies](https://fireflies.ai)** — Especializado en español LATAM.
+- **[Pepys Transcribe](https://pepys.co/es)** — Transcribe entrevistas, pódcast y vídeos con marcas de tiempo y etiquetas de hablante opcionales. Ofrece 60 minutos iniciales y créditos de prepago sin suscripción obligatoria.
 - **[Suno](https://suno.com)** — Generación musical.
 - **[ElevenLabs](https://elevenlabs.io)** — Clonación de voz, narración profesional.
 
