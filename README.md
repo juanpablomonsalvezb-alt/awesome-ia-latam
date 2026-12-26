@@ -67,6 +67,7 @@ Mantenido por la comunidad. Contribuciones bienvenidas vía Pull Request.
 - **[ElevenLabs](https://elevenlabs.io)** — Clonación de voz, narración profesional.
 
 ### Productividad
+- **[Donezo Inbox](https://donezoinbox.com/es/)** — Cliente de correo para Gmail y Google Workspace con atajos de teclado e IA opcional para preparar borradores y clasificar mensajes. Requiere cuenta. Un buzón conectado es gratuito.
 - **[Notion AI](https://www.notion.so/product/ai)** — Asistente de escritura integrado.
 - **[Granola](https://granola.ai)** — Notas de reuniones con IA.
 - **[Reflect](https://reflect.app)** — Notas conectadas con IA.
