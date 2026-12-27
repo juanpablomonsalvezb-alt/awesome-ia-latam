@@ -70,6 +70,7 @@ Mantenido por la comunidad. Contribuciones bienvenidas vía Pull Request.
 - **[Notion AI](https://www.notion.so/product/ai)** — Asistente de escritura integrado.
 - **[Granola](https://granola.ai)** — Notas de reuniones con IA.
 - **[Reflect](https://reflect.app)** — Notas conectadas con IA.
+- **[Sofia](https://www.sofia-post.com/es)** — Prepara textos para redes sociales a partir de fotos y permite programar las publicaciones desde WhatsApp.
 
 ### Programación
 - **[Cursor](https://cursor.com)** — IDE con IA, el favorito de desarrolladores hoy.
